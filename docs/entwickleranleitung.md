@@ -2,7 +2,7 @@
 
 Stand: 2. November 2026
 
-Diese Anleitung zeigt, wie du beide Firmwares baust und flashst, die Webseite änderst und ein Release vorbereitest. Aufbau und Schnittstellen der ESP32-Firmware stehen in [software_esp32.md](software_esp32.md).
+Diese Anleitung zeigt, wie du beide Firmwares baust und flashst, die Webseite änderst und ein Release vorbereitest. Aufbau und Schnittstellen der Firmwares stehen in [software_esp32.md](software_esp32.md) und [software_stm32.md](software_stm32.md).
 
 **Wichtig:** Die ESP32-Firmware braucht für einen erfolgreichen Build noch eine lokale Einstellung, Abschnitt 2 erklärt sie. Die Build-Befehle sind am 2. November 2026 unter Linux in einer Kopie durchgelaufen, mit Node 26. Getestet ist nur der Build, nichts davon lief auf echter Hardware.
 
