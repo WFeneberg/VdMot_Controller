@@ -40,7 +40,7 @@
 
 #include "Messenger.h"
 #include <Arduino.h>
-#include "Pushover.h"
+#include "PushOver.h"
 #include "ESP_Mail_Client.h"
 #include "globals.h"
 #include <string.h>

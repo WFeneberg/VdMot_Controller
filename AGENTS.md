@@ -25,7 +25,7 @@ pio run -e STM32_development_C2 -t upload   # upload_protocol = jlink
 
 There are no unit tests or lint config for the firmware (`software_esp32/test/` holds only the PlatformIO README, `test/test_logs.txt` is captured motor logs). Verification means building every affected env, then testing on hardware.
 
-`software_esp32` has no `lib/` directory and `davetcc/TaskManagerIO` is commented out in `lib_deps`, yet `VdmTask.h` includes it. A clean checkout may need that line restored (not verified by a build).
+Both `platform` versions are pinned on purpose (`espressif32@6.1.0`, `ststm32@17.0.0`); newer ones break the build. The ESP32 image currently exceeds the 1280 KB app partition, so `pio run` fails at `checkprogsize` after linking. For local builds, uncomment `board_build.partitions = min_spiffs.csv`, but do not commit it, because it changes the flash layout (see `docs/entwickleranleitung.md`).
 
 ### Generated web assets
 

@@ -44,7 +44,7 @@
 #include <ArduinoJson.h>
 #include "VdmConfig.h"
 #include <Syslog.h>
-#include "Pushover.h"
+#include "PushOver.h"
 #include "ESP_Mail_Client.h"
 
 class CMessenger
